@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Start med disse grunnleggende stilene */
+
+.header {
+    background-color: #4CAF50;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.nav {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+
+/*I navigasjon skal jeg bruke display: flex; for å sentrere lenkene både horisontalt og vertikalt.
+Dette er til å få den i midten av skjermen til å holde en symmetry 
+justify-content er brukt til å centere midt horisontalt.
+align-items: center; er brukt til å centere midt vertikalt.*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    display: flex;
+    padding: 20px;
+
+/*Her skal jeg bruke gap til å få litt pusterom mellom Hovedinnhold og Sideinnhold.
+Jeg skal også gjøre den mer profesjonel ved bruk av align-items.
+align-items: stretch; gjør at det blir egge kolonner blir like høye.*/
+    gap: 20px;
+    align-items: stretch;
+    justify-content: center;
+}
+
+.main-content {
+    background-color: #f1f1f1;
+    padding: 20px;
+    flex: 2;
+}
+
+.sidebar {
+    background-color: #ddd;
+    padding: 20px;
+    flex: 1;
+/*Bruker display: flex; for å sentrere innhold både horisontalt og vertikalt.
+justify-content er brukt til å centere midt horisontalt.
+align-items: center; er brukt til å centere midt vertikalt.*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/*Denne her funker til å få en mer responsiv nettside. 
+Når det er stor skjerm blir de side ved side.
+Når det er liten skjerm blir de under hverandre.
+Dette fikk jeg hjelp av KI med så at den reagerte til nettsiden med mindre responsetid.*/
+@media (max-width: 768px) {
+    .content {
+        flex-direction: column;
+    }
+}
