@@ -1,0 +1,38 @@
+/* Generelle stiler for siden.*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Grid layout for produktene.*/
+#produkter {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Styling for hvert produktkort.*/
+.produktkort {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+/* Hover-effekt for produktkort.*/
+.produktkort:hover {
+    transform: scale(1.05);
+}
+
+/* Styling for bilder i produktkort.*/
+.produktkort img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}

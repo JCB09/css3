@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T-skjorte - Nettbuttiken Klær</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Nettbuttiken Klær</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Hjem</a></li>
+                <li><a href="produkt.html">Produkter</a></li>
+                <li><a href="handlevogn.html">Handlekurv</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Flexbox container for bilde og info -->
+        <section class="produkt-detaljer">
+            <div class="produkt-bilde">
+                <img src="img/t-skjorte1.jpg" alt="T-skjorte">
+            </div>
+            <div class="produkt-info">
+                <h2>T-skjorte</h2>
+                <p>Pris: 199 NOK</p>
+                <p>Dette er en komfortabel og stilig t-skjorte laget av 100% bomull. Perfekt til hverdagsbruk.</p>
+                <button id="legg-i-handlekurv">Legg i handlekurv</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Nettbuttiken Klær. Alle rettigheter reservert til Jens Christian Borgenhaug.</p>
+    </footer>
+
+    <!-- Valgfri enkel popup modal -->
+    <div id="modal" class="hidden">
+        <div class="modal-innhold">
+            <p>Produktet er lagt til i handlekurven!</p>
+            <button id="lukk-modal">Lukk</button>
+        </div>
+    </div>
+
+    <script>
+        const knapp = document.getElementById('legg-i-handlekurv');
+        const modal = document.getElementById('modal');
+        const lukk = document.getElementById('lukk-modal');
+
+        knapp.addEventListener('click', () => {
+            modal.classList.remove('hidden');
+        });
+
+        lukk.addEventListener('click', () => {
+            modal.classList.add('hidden');
+        });
+    </script>
+</body>
+</html>

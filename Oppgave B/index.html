@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nettbuttiken JCB</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!-- Jeg lager forsiden med bruk av HTML og CSS, lager en header deretter referanse lenker ved bruk av href til andre sider. -->
+<body>
+    <div id="container"> 
+    <header>
+        <h1>Nettbuttiken Klær</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Hjem</a></li>
+                <li><a href="produkt.html">Produkter</a></li>
+                <li><a href="handlevogn.html">See Produktene</a></li>
+            </ul>
+        </nav>
+    </header>
+    </div>
+
+<!--- Her lager jeg siden og koden for produktene av Klær som skal bli visset på nettsiden. Jeg skal bruke section og id til å strukturere innholdet. -->
+<main>
+    <!-- I denne sectionen (produkter) skal jeg putte in alle produktene, jeg putter de i class så det blir enklere å bytte på hvordan det ser ut i css. 
+    Der jeg skal bruke grid. Derretter skriver jeg en href til å koble de til en annen fil som jeg skal bruke til å vise frem produktet ved bruk -->
+    <section id="produkter">
+    <div class="produktkort">
+        <img src="img/t-skjorte1.jpg" alt="T-skjorte">
+        <h2>T-skjorte</h2>
+        <p>Pris: 199 NOK</p>
+        <button>Kjøp nå</button>
+        <a href="produkt.html"><button>se mer</button></a>
+    </div>
+
+    <div class="produktkort">
+        <img src="img/t-skjorte2.jpg" alt="T-skjorte">
+        <h2>T-skjorte</h2>
+        <p>Pris: 499 NOK</p>
+        <button>Kjøp nå</button>
+        <a href="produkt.html"><button>se mer</button></a>
+    </div>
+
+    <div class="produktkort"> 
+        <img src="img/Jeans1.jpg" alt="Jeans">
+        <h2>Jeans</h2>
+        <p>Pris: 399 NOK</p>
+        <button>Kjøp nå</button>
+        <a href="produkt.html"><button>se mer</button></a>
+    </div>
+
+    <div class="produktkort">
+        <img src="img/Jeans2.jpg" alt="Jeans">
+        <h2>Jeans</h2>
+        <p>Pris: 599 NOK</p>
+        <button>Kjøp nå</button>
+        <a href="produkt.html"><button>se mer</button></a>
+    </div>
+
+    <div class="produktkort">
+        <img src="img/Hettegenser1.jpg" alt="Hettegenser">
+        <h2>Hettegenser</h2>
+        <p>Pris: 699 NOK</p>
+        <button>Kjøp nå</button>
+        <a href="produkt.html"><button>se mer</button></a>
+    </div>
+    
+    <div class="produktkort">
+        <img src="img/Hettegenser2.jpg" alt="Hettegenser">
+        <h2>Hettegenser</h2>
+        <p>Pris: 899 NOK</p>
+        <button>Kjøp nå</button>
+        <a href="produkt.html"><button>se mer</button></a>
+    </div>
+    </section>
+    
+    <section id="fremhevet">
+    
+    </section>
+
+    <section id="nyankomne">
+        
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2024 Nettbuttiken Klær. Alle rettigheter reservert til Jens Christian Borgenhaug.</p>
+</footer>
+</body>
+</html>
